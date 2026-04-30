@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>All Courses</h1>
+
+<a href="/course/new">Add Course</a>
+
+<% if (courses.length === 0) { %>
+    <p>No courses yet</p>
+<% } %>
+
+<ul>
+<% courses.forEach(c => { %>
+    <li>
+        <b><%= c.courseName %></b> - ₹<%= c.price %><br>
+        <a href="/courses/<%= c._id %>">View</a>
+        <a href="/courses/<%= c._id %>/edit">Edit</a>
+        <a href="/courses/<%= c._id %>/delete">Delete</a>
+    </li>
+<% }) %>
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1><%= course.courseName %></h1>
+
+<p>Price: ₹<%= course.price %></p>
+<p>Duration: <%= course.duration %></p>
+<p>Date: <%= course.courseStartDate.toDateString() %></p>
+
+<a href="/courses">Back</a>
+
+</body>
+</html>
